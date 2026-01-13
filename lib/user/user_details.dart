@@ -6,7 +6,7 @@ import 'package:atletes_sport_app/user/widget/sports.dart';
 
 class UserDetails extends StatefulWidget {
   // This widget is the root of your application.
-  late User user;
+  final User user;
 
   UserDetails(this.user);
 

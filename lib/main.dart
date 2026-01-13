@@ -5,7 +5,6 @@ import 'package:atletes_sport_app/constants.dart';
 import 'package:atletes_sport_app/ui/auth/authentication_bloc.dart';
 import 'package:atletes_sport_app/ui/loading_cubit.dart';
 import 'package:atletes_sport_app/ui/auth/login/login_screen.dart';
-import 'package:atletes_sport_app/home_events.dart';
 
 void main() => runApp(MultiRepositoryProvider(
       providers: [

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 
 class HeaderAppBar extends StatelessWidget {
-  late User user;
+  final User user;
   HeaderAppBar(this.user);
 
   @override

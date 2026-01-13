@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class CheckboxWidget extends StatefulWidget {
-  late Map<String, bool> sports;
+  final Map<String, bool> sports;
 
   CheckboxWidget(this.sports);
 

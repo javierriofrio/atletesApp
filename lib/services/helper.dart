@@ -1,5 +1,4 @@
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:atletes_sport_app/constants.dart';
 import 'package:progress_dialog/progress_dialog.dart';

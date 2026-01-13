@@ -7,7 +7,6 @@ import 'package:atletes_sport_app/event/event_add.dart';
 import 'package:atletes_sport_app/event/event_list_home.dart';
 
 import 'package:atletes_sport_app/ui/auth/login/login_screen.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 import 'package:atletes_sport_app/services/helper.dart';
@@ -49,7 +48,6 @@ class _EventState extends State<HomeEvents> {
 
   @override
   Widget build(BuildContext context) {
-    final List<Widget> children = _children();
     return BlocListener<AuthenticationBloc, AuthenticationState>(
         listener: (context, state) {
           if (state.authState == AuthState.unauthenticated) {
@@ -117,12 +115,11 @@ class _EventState extends State<HomeEvents> {
   }
 
   BottomNavigationBar bottomNavigationTabBarView() {
-    const iconSize = 40.0;
     return BottomNavigationBar(
       type: BottomNavigationBarType.fixed,
       backgroundColor: Colors.blue,
       selectedItemColor: Colors.white,
-      unselectedItemColor: Colors.white.withOpacity(.60),
+      unselectedItemColor: Colors.white.withValues(alpha: .60),
       selectedFontSize: 14,
       unselectedFontSize: 14,
       onTap: onTapTapped,

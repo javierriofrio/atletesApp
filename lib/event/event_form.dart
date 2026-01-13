@@ -6,7 +6,6 @@ import 'package:atletes_sport_app/services/authenticate.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 import 'package:firebase_storage/firebase_storage.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_polyline_points/flutter_polyline_points.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:image_picker/image_picker.dart';
@@ -22,7 +21,7 @@ const double PIN_INVISIBLE_POSITION = -220;
 
 class EventForm extends StatefulWidget {
 
-  late User user;
+  final User user;
   EventForm(this.user);
 
   @override
@@ -203,7 +202,7 @@ class _EventForm extends State<EventForm> {
   updateTime(Timer timer) {
     if (watch.isRunning) {
       setState(() {
-        Geolocator.getCurrentPosition(desiredAccuracy: LocationAccuracy.best)
+        Geolocator.getCurrentPosition(locationSettings: LocationSettings(accuracy: LocationAccuracy.best))
             .then((Position position) => locationList.add(position));
         elapsedTime = transformMilliSeconds(watch.elapsedMilliseconds);
       });

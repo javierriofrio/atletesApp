@@ -4,7 +4,7 @@ import 'package:atletes_sport_app/event/event_form.dart';
 
 class EventAdd extends StatelessWidget {
 
-  late User user;
+  final User user;
   EventAdd(this.user);
 
   ///Metodo build que crea la pantalla para agregar eventos

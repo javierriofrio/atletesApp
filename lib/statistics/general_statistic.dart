@@ -1,7 +1,3 @@
-import 'package:atletes_sport_app/event/description_event.dart';
-import 'package:atletes_sport_app/event/event_add.dart';
-import 'package:atletes_sport_app/event/event_find.dart';
-import 'package:atletes_sport_app/notification/ui/notification_ui.dart';
 import 'package:atletes_sport_app/services/authenticate.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:fl_chart/fl_chart.dart';
@@ -47,9 +43,6 @@ class _StatistictState extends State<GeneralStatistic> {
         color: Colors.cyanAccent
     ),
   ];
-  List<Widget> _children() =>
-      [EventAdd(user), NotificationUI(user), EventHome(widget.user)];
-
   GlobalKey<ScaffoldState> _drawerKey = GlobalKey();
 
   ///Metodo para manajar el menu inferior del app
@@ -125,7 +118,7 @@ class _StatistictState extends State<GeneralStatistic> {
   ///Metodo para obtener los futuros de los usuarios
   Future<List<User>> getUsers() async {
     final users = <User>[];
-    final doc = await FireStoreUtils.firestore.collection('users').get().then((value) => {
+    await FireStoreUtils.firestore.collection('users').get().then((value) => {
       print(value)
     });
 

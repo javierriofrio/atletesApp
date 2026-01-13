@@ -1,7 +1,5 @@
 import 'package:atletes_sport_app/home_events.dart';
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:atletes_sport_app/services/helper.dart';
 import 'package:atletes_sport_app/ui/auth/authentication_bloc.dart';
@@ -18,8 +16,6 @@ class LoginScreen extends StatefulWidget {
 }
 
 class _LoginScreen extends State<LoginScreen> {
-  final GlobalKey<FormState> _key = GlobalKey();
-  AutovalidateMode _validate = AutovalidateMode.disabled;
   String? email, password;
 
   @override
@@ -53,9 +49,6 @@ class _LoginScreen extends State<LoginScreen> {
               buildWhen: (old, current) =>
                   current is LoginFailureState && old != current,
               builder: (context, state) {
-                if (state is LoginFailureState) {
-                  _validate = AutovalidateMode.onUserInteraction;
-                }
                 return Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.center,

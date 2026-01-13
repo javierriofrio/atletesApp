@@ -3,10 +3,8 @@ import 'package:atletes_sport_app/user/model/user.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 
-import 'description_notification.dart';
-
 class NotificationUI extends StatelessWidget {
-  late User user;
+  final User user;
 
   NotificationUI(this.user);
 
