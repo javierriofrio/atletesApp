@@ -1,4 +1,3 @@
-import 'package:atletes_sport_app/event/event_add.dart';
 import 'package:atletes_sport_app/services/authenticate.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -9,7 +8,7 @@ import 'package:atletes_sport_app/event/description_event.dart';
 import 'event_edit.dart';
 
 class EventList extends StatelessWidget {
-  late User user;
+  final User user;
   EventList(this.user);
 
   ///Metodo buil para construir la pantalla de lista de eventos

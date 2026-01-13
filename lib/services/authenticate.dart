@@ -69,7 +69,7 @@ class FireStoreUtils {
       Map<String, dynamic> userData, AccessToken token) async {
     auth.UserCredential authResult = await auth.FirebaseAuth.instance
         .signInWithCredential(
-            auth.FacebookAuthProvider.credential(token.token));
+            auth.FacebookAuthProvider.credential(token.tokenString));
     User? user = await getCurrentUser(authResult.user?.uid ?? '');
     List<String> fullName = (userData['name'] as String).split(' ');
     String firstName = '';

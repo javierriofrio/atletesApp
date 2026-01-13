@@ -3,10 +3,17 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 
-class UserFind extends StatelessWidget {
-  late User user;
+class UserFind extends StatefulWidget {
+  final User user;
 
   UserFind(this.user);
+
+  @override
+  State<UserFind> createState() => _UserFindState();
+}
+
+class _UserFindState extends State<UserFind> {
+  List _searchResult = [];
 
   @override
   Widget build(BuildContext context) {
@@ -72,8 +79,4 @@ class UserFind extends StatelessWidget {
   onSearchTextChanged(String text) async {
     _searchResult.clear();
   }
-
-  List _searchResult = [];
-
-  List _eventDetails = [];
 }

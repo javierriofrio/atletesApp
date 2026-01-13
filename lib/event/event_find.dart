@@ -4,7 +4,7 @@ import 'package:atletes_sport_app/event/event_list.dart';
 import 'package:atletes_sport_app/user/model/user.dart';
 
 class EventHome extends StatelessWidget {
-  late User user;
+  final User user;
   EventHome(this.user);
 
   @override

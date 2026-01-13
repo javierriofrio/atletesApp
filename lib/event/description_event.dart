@@ -25,7 +25,7 @@ class DescriptionEvent extends StatelessWidget {
                     padding: const EdgeInsets.all(10.0),
                     child: Text(
                       descriptionEvent,
-                      style: TextStyle(color: Colors.black.withOpacity(0.6)),
+                      style: TextStyle(color: Colors.black.withValues(alpha: 0.6)),
                     ),
                   ),
                 ],

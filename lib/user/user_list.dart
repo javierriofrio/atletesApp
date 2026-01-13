@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:atletes_sport_app/event/description_event.dart';
 
 class UserList extends StatelessWidget {
-  late User user;
+  final User user;
   UserList(this.user);
 
   @override

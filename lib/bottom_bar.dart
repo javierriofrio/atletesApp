@@ -7,12 +7,11 @@ class BottomBar extends StatelessWidget {
   }
 
   BottomNavigationBar bottomNavigationTabBarView() {
-    const iconSize = 40.0;
     return BottomNavigationBar(
       type: BottomNavigationBarType.fixed,
       backgroundColor: Colors.blue,
       selectedItemColor: Colors.white,
-      unselectedItemColor: Colors.white.withOpacity(.60),
+      unselectedItemColor: Colors.white.withValues(alpha: .60),
       selectedFontSize: 14,
       unselectedFontSize: 14,
         items: [

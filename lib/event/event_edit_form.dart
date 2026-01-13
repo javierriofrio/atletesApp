@@ -38,7 +38,6 @@ class _EventEditForm extends State<EventEditForm> {
   late LatLng currentLocation;
   late LatLng destinationLocation;
   bool userBadgeSelected = false;
-  File? _image;
   Stopwatch watch = Stopwatch();
   late List<Position> locationList = [];
   late Timer timer;
@@ -204,7 +203,7 @@ class _EventEditForm extends State<EventEditForm> {
   updateTime(Timer timer) {
     if (watch.isRunning) {
       setState(() {
-        Geolocator.getCurrentPosition(desiredAccuracy: LocationAccuracy.best)
+        Geolocator.getCurrentPosition(locationSettings: LocationSettings(accuracy: LocationAccuracy.best))
             .then((Position position) => locationList.add(position));
         elapsedTime = transformMilliSeconds(watch.elapsedMilliseconds);
       });
